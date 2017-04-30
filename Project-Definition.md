@@ -12,7 +12,7 @@ Our aim is to use this data to raise awareness about the impact of migration on 
 
 #### PROJECTS & MILESTONES  
 
-[Status - DML Projects, Team, Partners (Apr 2017)](https://drive.google.com/open?id=0B5wwEaKCKt1Nbk1yVWplTFN0Tmc) (April 2017)  
+[DML Status - Projects, Team, Partners (Apr 2017)](https://drive.google.com/open?id=0B5wwEaKCKt1Nbk1yVWplTFN0Tmc)  
 
 **DML Service**  
 [Milestones](https://github.com/empowerhack/DrawMyLife-Service/milestones)  
