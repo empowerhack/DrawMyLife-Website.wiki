@@ -10,7 +10,9 @@ Our aim is to use this data to raise awareness about the impact of migration on 
 * by contributing unique data on the psychological health of refugee children to **UNOCHA’s Humanitarian Data Exchange (HDX)**, for use by NGOs, governments, and media.
 * by sharing our work and reaching out to new partners via the DML Team Website.
 
-#### PROJECTS & MILESTONES
+#### PROJECTS & MILESTONES  
+
+[Status - DML Projects, Team, Partners (Apr 2017)](https://drive.google.com/open?id=0B5wwEaKCKt1Nbk1yVWplTFN0Tmc) (April 2017)  
 
 **DML Service**  
 [Milestones](https://github.com/empowerhack/DrawMyLife-Service/milestones)  
